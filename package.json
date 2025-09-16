@@ -1,0 +1,18 @@
+{
+  "name": "noma-backend-vercel",
+  "version": "1.0.0",
+  "description": "Backend para NØMA con Mercado Pago y Supabase",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.x.x",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "mercadopago": "^1.5.17"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}
